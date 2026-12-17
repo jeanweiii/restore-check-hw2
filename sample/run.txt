@@ -1,0 +1,5 @@
+normal 100 50500 ok PASS PASS 0
+offset 100 50500 ok PASS FAIL 2
+difference offset 10 100 101
+difference offset 11 110 109
+Verified 2 cases and 2 differences
